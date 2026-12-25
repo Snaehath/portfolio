@@ -2,8 +2,8 @@
   "AI & Full-Stack Developer": "KI- & Full-Stack-Entwicklung",
   "Open to opportunities": "Offen für neue Möglichkeiten",
   "I train small AI models and build the products around them.": "Ich trainiere kleine KI-Modelle und entwickle die Produkte dazu.",
-  "Full-stack developer with a degree in AI and Data Science. Most recently I built the core of a customer data platform at GoodBards. On my own time I train language and speech models from scratch and ship desktop tools in Rust.": "Mein Hintergrund: Full-Stack-Entwicklung und ein Abschluss in KI und Data Science. Zuletzt habe ich bei GoodBards den Kern einer Customer Data Platform entwickelt. In meiner Freizeit trainiere ich Sprach- und Sprachsynthesemodelle von Grund auf und veröffentliche Desktop-Tools in Rust.",
-  "Exploring roles in AI, full-stack, mobile, and desktop engineering.": "Ich suche Positionen in den Bereichen KI, Full-Stack-, Mobile- und Desktop-Entwicklung.",
+  "I am a full-stack developer with a degree in Artificial Intelligence and Data Science. At GoodBards, I built the core of a customer data platform. In my own time, I train language and speech models from scratch and build desktop tools in Rust.": "Mein Hintergrund: Full-Stack-Entwicklung und ein Abschluss in Künstlicher Intelligenz und Data Science. Bei GoodBards habe ich den Kern einer Customer Data Platform entwickelt. In meiner Freizeit trainiere ich Sprach- und Sprachsynthesemodelle von Grund auf und entwickle Desktop-Tools in Rust.",
+  "I am looking for roles in AI, full-stack, mobile and desktop engineering.": "Ich suche Positionen in den Bereichen KI, Full-Stack-, Mobile- und Desktop-Entwicklung.",
   "Download resume": "Lebenslauf herunterladen",
   "View resume": "Lebenslauf ansehen",
   "Skip to content": "Zum Inhalt springen",
@@ -46,7 +46,7 @@
   "Play the voice": "Stimme abspielen",
   "Pause the voice": "Stimme pausieren",
   "Position in the audio": "Position im Audio",
-  "Spoken by TinyTTS, a model I trained": "Gesprochen von TinyTTS, einem von mir trainierten Modell",
+  "Spoken by TinyTTS, which I trained on an RTX 3050 laptop with 4 GB of VRAM and 16 GB of RAM.": "Gesprochen von TinyTTS, trainiert auf einem RTX-3050-Laptop mit 4 GB VRAM und 16 GB RAM.",
   "Models": "Modelle",
   "Products": "Produkte"
 }

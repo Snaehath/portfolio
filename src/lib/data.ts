@@ -75,7 +75,7 @@ export const EXPERIENCE: Experience[] = [
         de: "Aufbau der **Segmentierungs-Engine** mit kombinierbaren Abfragebedingungen für Echtzeit-Kohorten und zielgerichtete Kampagnen.",
       },
       {
-        en: "Developed the **AI Translation Studio** with chain-of-thought auditing, and a central **Prompt Studio** for versioned agent orchestration.",
+        en: "Developed the **AI Translation Studio** with chain-of-thought auditing and a central **Prompt Studio** for versioned agent orchestration.",
         de: "Entwicklung des **AI Translation Studio** mit nachvollziehbaren Gedankenketten (Chain-of-Thought) und eines zentralen **Prompt Studio** zur versionierten Agenten-Orchestrierung.",
       },
       {
@@ -93,7 +93,7 @@ export const EXPERIENCE: Experience[] = [
     stack: ["Python", "YOLOv8", "OCR", "Flask", "OpenCV"],
     bullets: [
       {
-        en: "Built a **vehicle classification system** with HSV colour detection and OCR, integrated through a Flask API into metro POS machines, with processing in **under 2 seconds**.",
+        en: "Built a **vehicle classification system** with HSV color detection and OCR, and integrated it into metro POS machines through a Flask API. Each vehicle is processed in **under 2 seconds**.",
         de: "Entwicklung eines **Systems zur Fahrzeugklassifizierung** mit HSV-Farberkennung und OCR, per Flask-API in die POS-Geräte der Metro integriert; Verarbeitung in **unter 2 Sekunden**.",
       },
     ],
@@ -124,7 +124,7 @@ export const PROJECTS: Project[] = [
           de: "**Flow-Matching**-Mel-Decoder mit Transformer-Textencoder und vortrainiertem Vocos-Vocoder.",
         },
         {
-          en: "Measured on 100 held-out sentences with an independent speech recogniser. The voice at the top of this page is this model.",
+          en: "Word error rate was measured on 100 held-out sentences with an independent speech recognizer. You can hear this model at the top of the page.",
           de: "Gemessen an 100 zurückgehaltenen Sätzen mit einem unabhängigen Spracherkenner. Die Stimme oben auf dieser Seite ist dieses Modell.",
         },
       ],
@@ -145,11 +145,11 @@ export const PROJECTS: Project[] = [
       metrics: [
         { value: "19.27M", label: { en: "parameters", de: "Parameter" } },
         { value: "400M", label: { en: "training tokens", de: "Trainings-Tokens" } },
-        { value: "~86/s", label: { en: "tokens on CPU", de: "Tokens auf CPU" } },
+        { value: "~86", label: { en: "tokens per second on a CPU", de: "Tokens pro Sekunde auf der CPU" } },
       ],
       bullets: [
         {
-          en: "Modern decoder design (**grouped-query attention**, RoPE, SwiGLU) that fits in under 90 MB of VRAM on a GPU.",
+          en: "Modern decoder design (**grouped-query attention**, RoPE, SwiGLU) that needs less than 90 MB of VRAM on a GPU.",
           de: "Moderne Decoder-Architektur (**Grouped-Query Attention**, RoPE, SwiGLU), die auf der GPU weniger als 90 MB VRAM belegt.",
         },
         {
@@ -165,7 +165,7 @@ export const PROJECTS: Project[] = [
     year: "2026",
     stack: ["Python", "PyTorch", "SFT", "DPO", "Ollama"],
     summary: {
-      en: "Turns a one-paragraph premise into a planned novel, and keeps a small local model consistent while it writes.",
+      en: "Turns a one-paragraph premise into a planned novel and keeps a small local model consistent while it writes.",
       de: "Macht aus einer kurzen Prämisse einen geplanten Roman und hält ein kleines lokales Modell beim Schreiben konsistent.",
     },
     links: [{ label: "GitHub", url: "https://github.com/Snaehath/AI-Author-Pipeline" }],
@@ -174,7 +174,7 @@ export const PROJECTS: Project[] = [
       metrics: [
         { value: "20→80%", label: { en: "valid scenes", de: "gültige Szenen" } },
         { value: "−80%", label: { en: "continuity violations", de: "Kontinuitätsfehler" } },
-        { value: "1.5B", label: { en: "parameter writer model", de: "Parameter im Schreibmodell" } },
+        { value: "1.5B", label: { en: "parameters in the writer model", de: "Parameter im Schreibmodell" } },
       ],
       bullets: [
         {
@@ -194,7 +194,7 @@ export const PROJECTS: Project[] = [
     year: "2025",
     stack: ["Next.js", "React", "TypeScript", "Node.js", "Express.js", "MongoDB", "SSE", "Tool-calling agents"],
     summary: {
-      en: "AI news and reading platform with a research agent that answers from a news archive and book catalog, with citations.",
+      en: "AI news and reading platform with a research agent that answers questions from a news archive and book catalog, with citations.",
       de: "KI-gestützte Nachrichten- und Leseplattform mit einem Rechercheagenten, der auf Basis eines Nachrichtenarchivs und Buchkatalogs mit Quellenangaben antwortet.",
     },
     links: [
@@ -209,11 +209,11 @@ export const PROJECTS: Project[] = [
       },
       bullets: [
         {
-          en: "Multi-provider failover (Gemini → NVIDIA NIM → OpenRouter), an **SSRF-safe scraper**, and JWT cookie auth with per-user rate limits.",
+          en: "Multi-provider failover (Gemini → NVIDIA NIM → OpenRouter), an **SSRF-safe scraper** and JWT cookie auth with per-user rate limits.",
           de: "Automatischer Anbieterwechsel bei Ausfällen (Gemini → NVIDIA NIM → OpenRouter), **SSRF-sicherer Scraper** und JWT-Cookie-Authentifizierung mit Ratenbegrenzung pro Nutzer.",
         },
         {
-          en: "Keeps a slow news API (10–30 s per call) fast with a **stale-while-revalidate cache**, request queuing and shared in-flight calls.",
+          en: "Hides the delay of a slow news API (10–30 s per call) with a **stale-while-revalidate cache**, request queuing and shared in-flight calls.",
           de: "Macht eine langsame Nachrichten-API (10–30 s pro Aufruf) schnell: **Stale-while-revalidate-Cache**, Warteschlange und gemeinsam genutzte laufende Anfragen.",
         },
       ],
@@ -225,7 +225,7 @@ export const PROJECTS: Project[] = [
     year: "2026",
     stack: ["Rust", "Tauri", "TypeScript", "Ollama"],
     summary: {
-      en: "Windows app where a local vision model renames, sorts and semantically searches your files. Nothing leaves the machine.",
+      en: "Windows app that uses local AI models to rename and sort your files and make them searchable by meaning. Nothing leaves your computer.",
       de: "Windows-App, in der ein lokales Vision-Modell Dateien umbenennt, sortiert und semantisch durchsuchbar macht. Alle Daten bleiben auf dem Gerät.",
     },
     links: [{ label: "GitHub", url: "https://github.com/Snaehath/Zorter" }],
@@ -233,7 +233,7 @@ export const PROJECTS: Project[] = [
       kind: "product",
       image: {
         src: "projects/zorter.webp",
-        alt: { en: "Zorter analysing an image and suggesting a file name", de: "Zorter analysiert ein Bild und schlägt einen Dateinamen vor" },
+        alt: { en: "Zorter analyzing an image and suggesting a file name", de: "Zorter analysiert ein Bild und schlägt einen Dateinamen vor" },
       },
       bullets: [
         {
@@ -241,7 +241,7 @@ export const PROJECTS: Project[] = [
           de: "Dateiverschiebungen sind **transaktional**: Fehlgeschlagene Vorgänge werden vollständig zurückgerollt, und jeder Lauf lässt sich rückgängig machen.",
         },
         {
-          en: "Search by meaning with local embeddings, tuned to run on a GPU with 4 GB of VRAM.",
+          en: "Semantic search uses local embeddings, and the whole app runs on a GPU with 4 GB of VRAM.",
           de: "Suche nach Bedeutung mit lokalen Embeddings, ausgelegt für GPUs mit 4 GB VRAM.",
         },
       ],
@@ -284,7 +284,7 @@ export const PROJECTS: Project[] = [
     year: "2026",
     stack: ["Rust", "Tauri", "Whisper", "Ollama", "Tool-calling agents"],
     summary: {
-      en: "Hands-free voice assistant for Windows. Speech recognition, language model and voice all run locally by default.",
+      en: "Hands-free voice assistant for Windows. The speech recognition, language model and voice all run locally by default.",
       de: "Freihändiger Sprachassistent für Windows. Spracherkennung, Sprachmodell und Stimme laufen standardmäßig lokal.",
     },
     links: [
@@ -299,11 +299,11 @@ export const PROJECTS: Project[] = [
       },
       bullets: [
         {
-          en: "Wake word → **Whisper** → local LLM **tool calling** → spoken reply, controlling apps, media and system settings.",
+          en: "Wake word → **Whisper** → local LLM **tool calling** → spoken reply. It controls apps, media and system settings.",
           de: "Aktivierungswort → **Whisper** → **Tool-Calling** mit lokalem LLM → gesprochene Antwort; steuert Apps, Medien und Systemeinstellungen.",
         },
         {
-          en: "Finds files by voice through Spotlight-Win's index, over a local named pipe.",
+          en: "Finds files by voice using Spotlight-Win's index, which it reaches over a local named pipe.",
           de: "Findet Dateien per Sprache über den Index von Spotlight-Win, verbunden durch eine lokale Named Pipe.",
         },
       ],
@@ -315,7 +315,7 @@ export const PROJECTS: Project[] = [
     year: "2026",
     stack: ["Flutter", "FastAPI", "ComfyUI", "SSE"],
     summary: {
-      en: "Mobile studio that generates images on your own PC, using ComfyUI workflows driven from a phone.",
+      en: "Mobile app that generates images on your own PC by running ComfyUI workflows from your phone.",
       de: "Mobiles Studio zur Bildgenerierung auf dem eigenen PC: ComfyUI-Workflows, gesteuert vom Smartphone.",
     },
     links: [{ label: "GitHub", url: "https://github.com/Snaehath/lumio" }],
@@ -343,7 +343,7 @@ export const PROJECTS: Project[] = [
     year: "2026",
     stack: ["TypeScript", "Bun", "Ollama", "Tool-calling agents", "MCP"],
     summary: {
-      en: "Coding agent that runs entirely on local models: edits files, runs commands, and asks before anything risky.",
+      en: "Coding agent that runs entirely on local models: it edits files, runs commands and asks before doing anything risky.",
       de: "Coding-Agent, der vollständig mit lokalen Modellen läuft: bearbeitet Dateien, führt Befehle aus und fragt vor riskanten Aktionen nach.",
     },
     links: [{ label: "GitHub", url: "https://github.com/Snaehath/autonomous-local-system-agent" }],
@@ -401,7 +401,7 @@ export const PROJECTS: Project[] = [
     year: "2026",
     stack: ["Rust", "Candle"],
     summary: {
-      en: "Research project in progress: training, inference and policy evaluation for decision models with Candle.",
+      en: "Ongoing research project covering training, inference and policy evaluation for decision models with Candle.",
       de: "Laufendes Forschungsprojekt: Training, Inferenz und Policy-Evaluierung für Entscheidungsmodelle mit Candle.",
     },
     links: [],
@@ -426,7 +426,7 @@ export const PROJECTS: Project[] = [
     year: "2026",
     stack: ["React Native", "TypeScript", "Expo", "Gemini"],
     summary: {
-      en: "One-minute-a-day English speaking coach that evaluates your speech and suggests one thing to improve.",
+      en: "English-speaking coach for one minute a day: it evaluates your speech and suggests one thing to improve.",
       de: "Englisch-Sprechtrainer für eine Minute am Tag: bewertet die Aussprache und nennt einen konkreten Verbesserungspunkt.",
     },
     links: [{ label: "GitHub", url: "https://github.com/Snaehath/SayWise" }],
@@ -459,7 +459,7 @@ export const PROJECTS: Project[] = [
     year: "2025",
     stack: ["Next.js", "React", "TypeScript", "SSE", "Zustand"],
     summary: {
-      en: "Prompt-engineering workspace that turns a rough idea into a structured blueprint, then an image.",
+      en: "Prompt-engineering workspace that turns a rough idea into a structured blueprint and then an image.",
       de: "Arbeitsumgebung für Prompt-Engineering: von der groben Idee über einen strukturierten Entwurf zum fertigen Bild.",
     },
     links: [
@@ -484,7 +484,7 @@ export const PROJECTS: Project[] = [
     year: "2025",
     stack: ["React", "TypeScript"],
     summary: {
-      en: "Sliding puzzle from your own images, with an auto-solve mode guided by Manhattan distance.",
+      en: "Sliding puzzle made from your own images, with an auto-solve mode guided by Manhattan distance.",
       de: "Schiebepuzzle aus eigenen Bildern mit automatischer Lösung auf Basis der Manhattan-Distanz.",
     },
     links: [{ label: "GitHub", url: "https://github.com/Snaehath/Sliding-image-puzzle" }],
@@ -506,7 +506,7 @@ export const PROJECTS: Project[] = [
     year: "2023",
     stack: ["JavaScript", "Canvas API"],
     summary: {
-      en: "Neon arcade game against the computer, built with no libraries.",
+      en: "Neon arcade game played against the computer, built without any libraries.",
       de: "Neon-Arcade-Spiel gegen den Computer, ganz ohne Bibliotheken.",
     },
     links: [
@@ -556,7 +556,7 @@ export const HACKATHONS: Hackathon[] = [
     title: "Bessemer Tech Catalyst",
     year: "2026",
     detail: {
-      en: "Built **TBX Finance Assistant**, a natural-language finance chatbot. The model only recognises intent; answers come from PostgreSQL through validated, parameterized SQL.",
+      en: "Built **TBX Finance Assistant**, a natural-language finance chatbot. The model only recognizes the user's intent; answers come from PostgreSQL through validated, parameterized SQL.",
       de: "Entwicklung von **TBX Finance Assistant**, einem Finanz-Chatbot in natürlicher Sprache. Das Modell erkennt nur die Absicht; die Antworten kommen über validiertes, parametrisiertes SQL aus PostgreSQL.",
     },
     link: "https://github.com/DoxxKnight-Studios/tbx-finance-assistant",

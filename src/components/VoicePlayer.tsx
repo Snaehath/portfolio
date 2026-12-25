@@ -76,7 +76,7 @@ export const VoicePlayer: React.FC = () => {
           <span key={i} className={time > 0 && time >= Number(start) ? "text-spark" : undefined}>{word} </span>
         ))}
       </p>
-      <p className="mt-1 text-sm text-white/75">{t("Spoken by TinyTTS, a model I trained")}</p>
+      <p className="mt-1 text-sm text-white/75">{t("Spoken by TinyTTS, which I trained on an RTX 3050 laptop with 4 GB of VRAM and 16 GB of RAM.")}</p>
     </div>
   );
 };

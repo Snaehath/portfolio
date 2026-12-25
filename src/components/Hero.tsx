@@ -47,11 +47,11 @@ export const Hero: React.FC<HeroProps> = ({ theme, toggleTheme, onSearch }) => {
           </p>
           <div>
             <p className="leading-relaxed text-white/90 max-w-xl">
-              {t("Full-stack developer with a degree in AI and Data Science. Most recently I built the core of a customer data platform at GoodBards. On my own time I train language and speech models from scratch and ship desktop tools in Rust.")}
+              {t("I am a full-stack developer with a degree in Artificial Intelligence and Data Science. At GoodBards, I built the core of a customer data platform. In my own time, I train language and speech models from scratch and build desktop tools in Rust.")}
             </p>
             <p className="mt-3 leading-relaxed text-white/90 max-w-xl">
               <strong className="text-spark font-semibold">{t("Open to opportunities")}.</strong>{" "}
-              {t("Exploring roles in AI, full-stack, mobile, and desktop engineering.")}
+              {t("I am looking for roles in AI, full-stack, mobile and desktop engineering.")}
             </p>
           </div>
         </div>
