@@ -23,7 +23,7 @@ Pushing to `main` deploys to GitHub Pages.
 | Interface labels in German | `src/messages/de.json` (the key is the English text) |
 | Resume | `public/resume.pdf` |
 | Project screenshots | `public/projects/` |
-| Hero voice (made with TinyTTS) | `public/audio/voice.mp3`, with its waveform and word timings in `src/lib/voice.json` |
+| Hero voice (made with Chirrup) | `public/audio/voice.mp3`, with its waveform and word timings in `src/lib/voice.json` |
 | Link preview image | `public/og.png` |
 
 A project appears on the main page when it has a `featured` block, under "Models" or "Products" depending on its `kind`; all others are listed under "View all projects".

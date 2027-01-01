@@ -46,7 +46,7 @@
   "Play the voice": "Stimme abspielen",
   "Pause the voice": "Stimme pausieren",
   "Position in the audio": "Position im Audio",
-  "Spoken by TinyTTS, which I trained on an RTX 3050 laptop with 4 GB of VRAM and 16 GB of RAM.": "Gesprochen von TinyTTS, trainiert auf einem RTX-3050-Laptop mit 4 GB VRAM und 16 GB RAM.",
+  "Spoken by Chirrup, my own text-to-speech model.": "Gesprochen von Chirrup, meinem eigenen Text-to-Speech-Modell.",
   "Models": "Modelle",
   "Products": "Produkte"
 }

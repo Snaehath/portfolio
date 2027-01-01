@@ -12,7 +12,7 @@ const Waveform: React.FC<{ className?: string; style?: React.CSSProperties }> = 
   </svg>
 );
 
-/** The hero voice: a TinyTTS recording whose waveform and words light up as it plays. */
+/** The hero voice: a Chirrup clip whose waveform and words light up as it plays. */
 export const VoicePlayer: React.FC = () => {
   const { t } = useTranslations();
   const audioRef = useRef<HTMLAudioElement>(null);
@@ -76,7 +76,7 @@ export const VoicePlayer: React.FC = () => {
           <span key={i} className={time > 0 && time >= Number(start) ? "text-spark" : undefined}>{word} </span>
         ))}
       </p>
-      <p className="mt-1 text-sm text-white/75">{t("Spoken by TinyTTS, which I trained on an RTX 3050 laptop with 4 GB of VRAM and 16 GB of RAM.")}</p>
+      <p className="mt-1 text-sm text-white/75">{t("Spoken by Chirrup, my own text-to-speech model.")}</p>
     </div>
   );
 };

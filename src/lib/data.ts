@@ -102,20 +102,20 @@ export const EXPERIENCE: Experience[] = [
 
 export const PROJECTS: Project[] = [
   {
-    id: "tinytts",
-    name: "TinyTTS",
+    id: "chirrup",
+    name: "Chirrup",
     year: "2026",
     stack: ["Python", "PyTorch"],
     summary: {
-      en: "Compact English text-to-speech model, trained and run on a 4 GB laptop GPU.",
-      de: "Kompaktes englisches Text-to-Speech-Modell, trainiert und betrieben auf einer Laptop-GPU mit 4 GB.",
+      en: "Compact English text-to-speech model that works on a 4 GB GPU.",
+      de: "Kompaktes englisches Text-to-Speech-Modell, das auf einer GPU mit 4 GB läuft.",
     },
-    links: [{ label: "GitHub", url: "https://github.com/Snaehath/Tinytts" }],
+    links: [{ label: "GitHub", url: "https://github.com/Snaehath/chirrup-tts" }],
     featured: {
       kind: "model",
       metrics: [
         { value: "18M", label: { en: "parameters", de: "Parameter" } },
-        { value: "5.8%", label: { en: "word error rate (real speech: 3.6%)", de: "Wortfehlerrate (echte Sprache: 3,6 %)" } },
+        { value: "5.2%", label: { en: "word error rate (real speech: 3.6%)", de: "Wortfehlerrate (echte Sprache: 3,6 %)" } },
         { value: "25×", label: { en: "faster than real time", de: "schneller als Echtzeit" } },
       ],
       bullets: [
